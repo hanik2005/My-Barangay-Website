@@ -1,0 +1,49 @@
+.school-location{
+    font-size: 0.85rem !important; /* Slightly smaller than body text */
+    color: #718096 !important;     /* Soft slate gray for secondary info */
+    display: flex;
+    align-items: center;
+    gap: 1px;                     
+    font-weight: 500;
+}
+.school-type{
+    display: block;
+    font-size: 0.85rem;
+    color: #718096;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+    text-align: center;
+}
+#school-intro{
+    text-align: center;
+    color: #666;
+    font-size: 1rem;
+}
+.school-content h1{
+    color: var(--primary-color);
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 24px;
+    position: relative;
+}
+.school-content p{
+    margin-bottom: 24px;
+}
+.school-location i{
+    color: var(--accent-color);    /* Uses your Vibrant Barangay Gold */
+    font-size: 1.1rem;
+}
+.school-content .displayImages{
+    max-width: 40%;
+}
+.school-content h1::after{
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--accent-color);
+    margin: 8px auto 0 auto;
+    border-radius: 2px;
+}

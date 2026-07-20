@@ -1,0 +1,47 @@
+.event-location-text{
+    font-size: 0.85rem !important; /* Slightly smaller than body text */
+    color: #718096 !important;     /* Soft slate gray for secondary info */
+    display: flex;
+    align-items: center;
+    gap: 1px;                     
+    font-weight: 500;
+}
+.event-badge {
+    color: var(--accent-color);
+    padding: 6px 14px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-align: center;
+}
+#event-intro{
+    text-align: center;
+    color: #666;
+    font-size: 1rem;
+}
+.event-content h1{
+    color: var(--primary-color);
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 24px;
+    position: relative;
+}
+.event-content p{
+    margin-bottom: 24px;
+}
+.event-location-text i{
+    color: var(--accent-color);    /* Uses your Vibrant Barangay Gold */
+    font-size: 1.1rem;
+}
+.event-content .displayImages{
+    max-width: 50%;
+}
+.event-content h1::after{
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--accent-color);
+    margin: 8px auto 0 auto;
+    border-radius: 2px;
+}

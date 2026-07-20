@@ -1,0 +1,55 @@
+.tourest_spots h1{
+    color: var(--primary-color);
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 24px;
+    position: relative;
+}
+.tourest_spots h2{
+    color: var(--primary-color);
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 24px;
+    margin-top: 50px;
+    position: relative;
+}
+.tourest_spots p{
+    margin-top: 20px;
+}
+.tourest_spots h2::after, .tourest_spots h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--accent-color);
+    margin: 8px auto 0 auto;
+    border-radius: 2px;
+}
+.attraction-location {
+    font-size: 0.85rem !important; /* Slightly smaller than body text */
+    color: #718096 !important;     /* Soft slate gray for secondary info */
+    display: flex;
+    align-items: center;
+    gap: 1px;                     
+    font-weight: 500;
+}
+
+.attraction-location i {
+    color: var(--accent-color);    /* Uses your Vibrant Barangay Gold */
+    font-size: 1.1rem;
+}
+#attraction-intro{
+    text-align: center;
+    color: #666;
+    font-size: 1rem;
+}
+
+.tourest_spots h1::after{
+     content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--accent-color);
+    margin: 8px auto 0 auto;
+    border-radius: 2px;
+}

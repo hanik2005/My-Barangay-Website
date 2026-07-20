@@ -1,0 +1,44 @@
+.welcome p{
+    margin-bottom: 20px;
+}
+.about p{
+    margin-bottom: 20px;
+}
+
+.image-collage {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-auto-rows: 200px;
+    gap: 15px; /* Spaces out the images */
+}
+
+/* Individual Image Items */
+.collage-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px; /* Smooth corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.collage-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures photos don't stretch ugly */
+    transition: transform 0.3s ease; /* Smooth hover zoom effect */
+}
+
+/* Hover effect to make it interactive */
+.collage-item:hover img {
+    transform: scale(1.05);
+}
+
+/* Desktop layout feature: Makes the first image take up more space */
+@media (min-width: 768px) {
+    .image-collage {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    .item-large {
+        grid-column: span 2;
+        grid-row: span 2;
+    }
+}

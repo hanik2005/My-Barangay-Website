@@ -1,0 +1,137 @@
+/* ==========================================
+   OFFICIALS & LEADERSHIP SECTION
+   ========================================== */
+
+.officials-section h2{
+    color: var(--primary-color);
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 24px;
+    position: relative;
+}
+.officials-section h2::after, .officials-section h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--accent-color);
+    margin: 8px auto 0 auto;
+    border-radius: 2px;
+}
+.officials-section {
+    padding: 60px 24px;
+    background-color: var(--text-light);
+}
+ .officials-section p{
+    text-align: center;
+ }
+
+.sub-section-title {
+    text-align: center;
+    color: var(--primary-color);
+    font-size: 22px;
+    margin: 40px 0 24px 0;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* Centering the Captain layout row */
+.captain-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.captain-card {
+    max-width: 320px;
+    border: 2px solid var(--accent-color) !important; /* Highlights the main leader */
+}
+.secretary-card{
+    max-width: 320px;
+    border: 2px solid var(--accent-color) !important; /* Highlights the main leader */
+    margin: 10px;
+}
+.chairperson-card{
+    max-width: 320px;
+    border: 2px solid var(--accent-color) !important; /* Highlights the main leader */
+    margin: 10px;
+}
+
+.chairperson-secretary-container{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    
+}
+
+/* Base Responsive Grid for Council */
+.officials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Specific rule to center alignment on small rosters if rows drop short */
+.sk-grid {
+    justify-content: center;
+}
+
+/* Card Presentation Architecture */
+.official-card {
+    background: var(--bg-light);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    text-align: center;
+    transition: var(--transition-fast);
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.official-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+/* Standardized Image frame (Square headshots work best) */
+.official-img-wrapper {
+    width: 100%;
+    height: 240px;
+    background-color: #e2e8f0; /* Fallback placeholder color */
+    overflow: hidden;
+}
+
+.official-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Meta Data Blocks */
+.official-info {
+    padding: 16px;
+}
+
+.official-info h3 {
+    font-size: 16px;
+    color: var(--text-dark);
+    margin-bottom: 4px;
+    font-weight: 700;
+}
+
+.official-role {
+    font-size: 13px;
+    color: var(--primary-color);
+    font-weight: 600;
+    display: inline-block;
+    background-color: var(--bg-alt);
+    padding: 2px 10px;
+    border-radius: 20px;
+}
+.officials-images{
+    max-width: 50%;
+}
+

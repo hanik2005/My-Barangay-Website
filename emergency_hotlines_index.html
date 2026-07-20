@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barangay Macasandig - Emergency Hotlines</title>
+    <link rel="stylesheet" href="Design/main.css">
+    <link rel="stylesheet" href="Design/emergency_hotlines_design.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <img src="resources/banner.png" alt="" id="logo" class="nav-logo">
+                <span class="brand-text">Brgy. Macasandig</span>
+            </div>
+            
+            <button class="menu-btn" onclick="myFunction()" aria-label="Toggle navigation">
+                <i class="fa fa-bars"></i>
+            </button>
+
+            <ul id="myHamburger" class="nav-links">
+                <li><a href="home.html" class="active">Home</a></li>
+                <li><a href="home.html#about">About the Barangay</a></li>
+                <li><a href="tourest_index.html">Tourist Attractions</a></li>
+                <li><a href="officials_index.html">Officials</a></li>
+                <li><a href="emergency_hotlines_index.html">Emergency Hotlines</a></li>
+                <li><a href="schools_index.html">Schools</a></li>
+                <li><a href="festivals_events_index.html">Festivals and Events</a></li>
+                <li><a href="emergency_hotlines_index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="banner">
+            <div class="banner-content">
+                <h1>Barangay Macasandig</h1>
+                <p>City of Cagayan de Oro</p>
+                <img src="resources/banner.png" alt="Barangay Macasandig Logo" id="bannerLogo">
+            </div>
+        </section>
+
+        <section class="hotlines-section" id="hotlines">
+        <div class="section-title">
+            <h2>Emergency Hotlines</h2>
+            <p>Immediate public assistance lines and emergency support systems</p>
+        </div>
+        
+        <div class="hotlines-container">
+            
+            <!-- Police Row -->
+            <div class="hotline-card-row">
+                <div class="hotline-img-frame">
+                    <img src="resources/Emergency_Hotlines_Images/police.jpg" alt="Macasandig Police Station 9 Map/Location">
+                </div>
+                <div class="hotline-text-details">
+                    <strong>Macasandig Police (Station 9)</strong>
+                    <p class="hotline-desc">Provides law enforcement, community safety patrols, and immediate crime response within the barangay.</p>
+                    <div class="hotline-info"><i class="fa fa-phone"></i> <span>09770128666</span></div>
+                    <div class="hotline-info"><i class="fa fa-map-marker"></i> Tomas Saco St, Macasandig, Cagayan de Oro City</div>
+                </div>
+            </div>
+
+            <!-- Fire Row -->
+            <div class="hotline-card-row">
+                <div class="hotline-img-frame">
+                    <img src="resources/Emergency_Hotlines_Images/Firestation.jpg" alt="CDO Fire Station Map/Location">
+                </div>
+                <div class="hotline-text-details">
+                    <strong>Station 4A - Macasandig Firestation</strong>
+                    <p class="hotline-desc">Responds to fire emergencies, structural hazards, and conducts fire safety inspections.</p>
+                    <div class="hotline-info"><i class="fa fa-phone"></i> <span>09763471933</span></div>
+                    <div class="hotline-info"><i class="fa fa-map-marker"></i> Aluba, Macasandig, Cagayan de Oro City</div>
+                </div>
+            </div>
+
+            <!-- Health Center Row -->
+            <div class="hotline-card-row">
+                <div class="hotline-img-frame">
+                    <img src="resources/Emergency_Hotlines_Images/Macasandig_health_Center.jpg" alt="Barangay Health Center Map/Location">
+                </div>
+                <div class="hotline-text-details">
+                    <strong>Macasandig Health Center</strong>
+                    <p class="hotline-desc">Offers basic medical check-ups, maternal care, immunizations, and community health services.</p>
+                    <div class="hotline-info"><i class="fa fa-phone"></i> <span>09852564587</span></div>
+                    <div class="hotline-info"><i class="fa fa-map-marker"></i> Near Barangay Hall, Macasandig, Cagayan de Oro City</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+       
+    </main>
+
+    <footer class="site-footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-col footer-location">
+                <h3>Brgy. Macasandig Location</h3>
+                <section class="map-section">
+                    <div id="map"></div>
+                </section>
+            </div>
+
+            <div class="footer-col footer-nav">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="home.html" class="active">Home</a></li>
+                    <li><a href="home.html#about">About the Barangay</a></li>
+                    <li><a href="tourest_index.html">Tourist Attractions</a></li>
+                    <li><a href="officials_index.html">Officials</a></li>
+                    <li><a href="emergency_hotlines_index.html">Emergency Hotlines</a></li>
+                    <li><a href="schools_index.html">Schools</a></li>
+                    <li><a href="festivals_events_index.html">Festivals and Events</a></li>
+                </ul>
+            </div>
+
+              <div class="footer-col footer-services">
+                <h3>Our Services</h3>
+                <ul>
+                    <li>Barangay Clearances</li>
+                    <li>Certificate of Indigency</li>
+                    <li>Business Endorsements</li>
+                    <li>Lupon Dispute Mediation</li>
+                </ul>
+                <h3 style="margin-top: 15px;">Office Hours</h3>
+                <p><i class="fa-solid fa-clock"></i> Mon - Fri | 8:00 AM - 5:00 PM</p>
+                <p><small style="color: #bbb;">*Emergency response is active 24/7</small></p>
+            </div>
+
+            <div class="footer-col footer-contact">
+                <h3>Contact Us</h3>
+                <p><i class="fa fa-map-marker"></i> FJ8V+5RV, Tomas Saco St, Cagayan De Oro City, Misamis Oriental</p>
+                <p><i class="fa fa-phone"></i> +63 (088) 882 6229</p>
+                <p><i class="fa fa-envelope"></i>  macasandigcdeo@gmail.com</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Barangay Macasandig | All Rights Reserved</p>
+        </div>
+</footer>
+
+    <script src="Script/hamburger.js"></script>
+    <script src="Script/map.js"></script>
+</body>
+</html>

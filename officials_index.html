@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barangay Macasandig - Officials</title>
+    <link rel="stylesheet" href="Design/main.css">
+    <link rel="stylesheet" href="Design/officials_design.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <img src="resources/banner.png" alt="" id="logo" class="nav-logo">
+                <span class="brand-text">Brgy. Macasandig</span>
+            </div>
+            
+            <button class="menu-btn" onclick="myFunction()" aria-label="Toggle navigation">
+                <i class="fa fa-bars"></i>
+            </button>
+
+            <ul id="myHamburger" class="nav-links">
+                <li><a href="home.html" class="active">Home</a></li>
+                <li><a href="home.html#about">About the Barangay</a></li>
+                <li><a href="tourest_index.html">Tourist Attractions</a></li>
+                <li><a href="officials_index.html">Officials</a></li>
+                <li><a href="emergency_hotlines_index.html">Emergency Hotlines</a></li>
+                <li><a href="schools_index.html">Schools</a></li>
+                <li><a href="festivals_events_index.html">Festivals and Events</a></li>
+                <li><a href="officials_index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="banner">
+            <div class="banner-content">
+                <h1>Barangay Macasandig</h1>
+                <p>City of Cagayan de Oro</p>
+                <img src="resources/banner.png" alt="Barangay Macasandig Logo" id="bannerLogo">
+            </div>
+        </section>
+
+        <section class="officials-section" id="officials">
+                <h2>Barangay Officials</h2>
+                <p>The dedicated leaders serving the community of Barangay Macasandig</p>
+
+            <!-- 1. Barangay Captain (The Chief Exec) -->
+            <div class="captain-container">
+                <div class="official-card captain-card">
+                    <div class="official-img-wrapper">
+                        <img src="resources/officials/captain.jpg" alt="Barangay Captain">
+                    </div>
+                    <div class="official-info">
+                        <h3>Hon. MARIO B. BOLANIO SR</h3>
+                        <span class="official-role">Barangay Captain</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chairperson-secretary-container">
+                <div class="official-card chairperson-card">
+                    <div class="official-img-wrapper">
+                        <img src="resources/officials/chairperson.jpg" alt="SK Chairperson">
+                    </div>
+                    <div class="official-info">
+                        <h3>Hon. MARY GRACE P. PABILLARAN</h3>
+                        <span class="official-role">SK Chairperson</span>
+                    </div>
+                </div>
+
+                <div class="official-card secretary-card">
+                    <div class="official-img-wrapper">
+                        <img src="resources/officials/secretary.jpg" alt="Barangay Captain">
+                    </div>
+                    <div class="official-info">
+                        <h3>Hon. ADOLFO O. EMIA SR</h3>
+                        <span class="official-role">Barangay Secretary</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Barangay Council (Kagawads) -->
+            <h3 class="sub-section-title">Barangay Councilors</h3>
+            <div class="officials-grid">
+                <div class="official-card">
+                    <div class="official-img-wrapper"><img src="resources/officials/k1.jpg" alt="Kagawad"></div>
+                    <div class="official-info"><h3>Hon. ERIC W. WABAN</h3><span class="official-role">Barangay Kagawad</span></div>
+                </div>
+                <div class="official-card">
+                    <div class="official-img-wrapper"><img src="resources/officials/k2.jpg" alt="Kagawad"></div>
+                    <div class="official-info"><h3>Hon. AMOR G. SANCHEZ </h3><span class="official-role">Barangay Kagawad</span></div>
+                </div>
+                <div class="official-card">
+                    <div class="official-img-wrapper"><img src="resources/officials/k3.jpg" alt="Kagawad"></div>
+                    <div class="official-info"><h3>Hon. CLEMENCIA Q. NERI</h3><span class="official-role">Barangay Kagawad</span></div>
+                </div>
+                <div class="official-card">
+                    <div class="official-img-wrapper"><img src="resources/officials/k4.jpg" alt="Kagawad"></div>
+                    <div class="official-info"><h3>Hon. DARYL M. PIMENTEL</h3><span class="official-role">Barangay Kagawad</span></div>
+                </div>
+                <div class="official-card">
+                    <div class="official-img-wrapper"><img src="resources/officials/k5.jpg" alt="Kagawad"></div>
+                    <div class="official-info"><h3>Hon. LEE MICHAEL B. PAAYAS</h3><span class="official-role">Barangay Kagawad</span></div>
+                </div>
+                <div class="official-card">
+                    <div class="official-img-wrapper"><img src="resources/officials/k6.jpg" alt="Kagawad"></div>
+                    <div class="official-info"><h3>Hon. JESUS A. OLANO</h3><span class="official-role">Barangay Kagawad</span></div>
+                </div>
+                <div class="official-card">
+                    <div class="official-img-wrapper"><img src="resources/officials/k7.jpg" alt="Kagawad"></div>
+                    <div class="official-info"><h3>Hon. JEROME M. DAABAY</h3><span class="official-role">Barangay Kagawad</span></div>
+                </div>
+            </div>
+
+            <!-- 3. Sangguniang Kabataan (SK) -->
+            <h3 class="sub-section-title">SK Officials</h3>
+            <div class="officials-grid sk-grid">
+                <div class="official-card sk-chair">
+                    <div class="official-img-wrapper"><img src="resources/officials/sk3.jpg" alt="SK Kagawad" class="officials-images"></div>
+                    <div class="official-info"><h3>Hon. Rachel Jane V. Esling</h3><span class="official-role">SK Kagawad</span></div>
+                </div>
+                <div class="official-card">
+                    <div class="official-img-wrapper"><img src="resources/officials/sk1.jpg" alt="SK Kagawad"></div>
+                    <div class="official-info"><h3>Hon. Jessie Gil Dumo</h3><span class="official-role">SK Kagawad</span></div>
+                </div>
+                <div class="official-card">
+                    <div class="official-img-wrapper"><img src="resources/officials/sk2.jpg" alt="SK Kagawad"></div>
+                    <div class="official-info"><h3>Hon. Shaina Rose V. Galdo</h3><span class="official-role">SK Kagawad</span></div>
+                </div>
+            </div>
+        </section>
+
+       
+    </main>
+
+    <footer class="site-footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-col footer-location">
+                <h3>Brgy. Macasandig Location</h3>
+                <section class="map-section">
+                    <div id="map"></div>
+                </section>
+            </div>
+
+            <div class="footer-col footer-nav">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="home.html" class="active">Home</a></li>
+                    <li><a href="home.html#about">About the Barangay</a></li>
+                    <li><a href="tourest_index.html">Tourist Attractions</a></li>
+                    <li><a href="officials_index.html">Officials</a></li>
+                    <li><a href="emergency_hotlines_index.html">Emergency Hotlines</a></li>
+                    <li><a href="schools_index.html">Schools</a></li>
+                    <li><a href="festivals_events_index.html">Festivals and Events</a></li>
+                </ul>
+            </div>
+
+              <div class="footer-col footer-services">
+                <h3>Our Services</h3>
+                <ul>
+                    <li>Barangay Clearances</li>
+                    <li>Certificate of Indigency</li>
+                    <li>Business Endorsements</li>
+                    <li>Lupon Dispute Mediation</li>
+                </ul>
+                <h3 style="margin-top: 15px;">Office Hours</h3>
+                <p><i class="fa-solid fa-clock"></i> Mon - Fri | 8:00 AM - 5:00 PM</p>
+                <p><small style="color: #bbb;">*Emergency response is active 24/7</small></p>
+            </div>
+
+            <div class="footer-col footer-contact">
+                <h3>Contact Us</h3>
+                <p><i class="fa fa-map-marker"></i> FJ8V+5RV, Tomas Saco St, Cagayan De Oro City, Misamis Oriental</p>
+                <p><i class="fa fa-phone"></i> +63 (088) 882 6229</p>
+                <p><i class="fa fa-envelope"></i> macasandigcdeo@gmail.com</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Barangay Macasandig | All Rights Reserved</p>
+        </div>
+</footer>
+
+    <script src="Script/hamburger.js"></script>
+    <script src="Script/map.js"></script>
+</body>
+</html>

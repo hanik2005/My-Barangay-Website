@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barangay Macasandig - Tourest Attractions</title>
+    <link rel="stylesheet" href="Design/main.css">
+    <link rel="stylesheet" href="Design/tourest.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <img src="resources/banner.png" alt="" id="logo" class="nav-logo">
+                <span class="brand-text">Brgy. Macasandig</span>
+            </div>
+            
+            <button class="menu-btn" onclick="myFunction()" aria-label="Toggle navigation">
+                <i class="fa fa-bars"></i>
+            </button>
+
+            <ul id="myHamburger" class="nav-links">
+                <li><a href="home.html" class="active">Home</a></li>
+                <li><a href="home.html#about">About the Barangay</a></li>
+                <li><a href="officials_index.html">Officials</a></li>
+                <li><a href="emergency_hotlines_index.html">Emergency Hotlines</a></li>
+                <li><a href="schools_index.html">Schools</a></li>
+                <li><a href="festivals_events_index.html">Festivals and Events</a></li>
+                <li><a href="tourest_index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+         <section class="banner">
+            <div class="banner-content">
+                <h1>Barangay Macasandig</h1>
+                <p>City of Cagayan de Oro</p>
+                <img src="resources/banner.png" alt="Barangay Macasandig Logo" id="bannerLogo">
+            </div>
+        </section>
+           
+        <section class="tourest_spots">
+            <h1>Tourest Attractions of Barangay Macasandig</h1>
+            <p id="attraction-intro">Discover the beauty, views, and unique spots of Barangay Macasandig</p>
+          
+
+
+            <h2>1. High Ridge Resort and Restaurant</h2>
+            <img src="resources/spots/high-ridge-image.jpg" alt="" class="displayImages">
+            <p class="attraction-location">
+                <i class="fa fa-map-marker" id="attraction-text"></i> Upper Macasandig, Cagayan de Oro City
+            </p>
+            <p>Perched on the highlands of Upper Macasandig, 
+                High Ridge offers an incredible panoramic view of the Cagayan de Oro skyline. 
+                It's the perfect spot for evening dining under the city lights.
+            </p>
+
+
+            <h2>2. Stargate Resort</h2>
+            <img src="resources/spots/star-gate-image.jpg" alt="" class="displayImages">
+            <p class="attraction-location">
+                <i class="fa fa-map-marker"></i> Riverside, Macasandig, Cagayan de Oro City
+            </p>
+            <p>A peaceful, family-friendly riverside getaway featuring unique themed cottages, 
+                lush gardens, and swimming pools. Ideal for staycations, events, and relaxing photography.</p>
+
+            <h2>3. River Boulevard Views</h2>
+            <img src="resources/spots/River-Boulevard-image.jpg" alt="" class="displayImages">
+            <p class="attraction-location">
+            <i class="fa fa-map-marker"></i> Boulevard Access Rd, Macasandig, Cagayan de Oro City
+            </p>
+            <p>Bordering the famous Cagayan de Oro River, this scenic stretch offers 
+                beautiful sunset views and access to the city's expanding river protection and 
+                lifestyle boulevards.</p>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-col footer-location">
+                <h3>Brgy. Macasandig Location</h3>
+                <section class="map-section">
+                    <div id="map"></div>
+                </section>
+            </div>
+
+            <div class="footer-col footer-nav">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="home.html" class="active">Home</a></li>
+                    <li><a href="home.html#about">About the Barangay</a></li>
+                    <li><a href="tourest_index.html">Tourist Attractions</a></li>
+                    <li><a href="officials_index.html">Officials</a></li>
+                    <li><a href="emergency_hotlines_index.html">Emergency Hotlines</a></li>
+                    <li><a href="schools_index.html">Schools</a></li>
+                    <li><a href="festivals_events_index.html">Festivals and Events</a></li>
+                </ul>
+            </div>
+
+              <div class="footer-col footer-services">
+                <h3>Our Services</h3>
+                <ul>
+                    <li>Barangay Clearances</li>
+                    <li>Certificate of Indigency</li>
+                    <li>Business Endorsements</li>
+                    <li>Lupon Dispute Mediation</li>
+                </ul>
+                <h3 style="margin-top: 15px;">Office Hours</h3>
+                <p><i class="fa-solid fa-clock"></i> Mon - Fri | 8:00 AM - 5:00 PM</p>
+                <p><small style="color: #bbb;">*Emergency response is active 24/7</small></p>
+            </div>
+
+            <div class="footer-col footer-contact">
+                <h3>Contact Us</h3>
+                <p><i class="fa fa-map-marker"></i> FJ8V+5RV, Tomas Saco St, Cagayan De Oro City, Misamis Oriental</p>
+                <p><i class="fa fa-phone"></i> +63 (088) 882 6229</p>
+                <p><i class="fa fa-envelope"></i> macasandigcdeo@gmail.com</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Barangay Macasandig | All Rights Reserved</p>
+        </div>
+</footer>
+
+    <script src="Script/hamburger.js"></script>
+    <script src="Script/map.js"></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barangay Macasandig - Home</title>
+    <link rel="stylesheet" href="Design/main.css">
+    <link rel="stylesheet" href="Design/image_collage.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <img src="resources/banner.png" alt="" id="logo" class="nav-logo">
+                <span class="brand-text">Brgy. Macasandig</span>
+            </div>
+            
+            <button class="menu-btn" onclick="myFunction()" aria-label="Toggle navigation">
+                <i class="fa fa-bars"></i>
+            </button>
+
+            <ul id="myHamburger" class="nav-links">
+                <li><a href="home.html" class="active">Home</a></li>
+                <li><a href="home.html#about">About the Barangay</a></li>
+                <li><a href="tourest_index.html">Tourist Attractions</a></li>
+                <li><a href="officials_index.html">Officials</a></li>
+                <li><a href="emergency_hotlines_index.html">Emergency Hotlines</a></li>
+                <li><a href="schools_index.html">Schools</a></li>
+                <li><a href="festivals_events_index.html">Festivals and Events</a></li>
+                <li><a href="home.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="banner">
+            <div class="banner-content">
+                <h1>Barangay Macasandig</h1>
+                <p>City of Cagayan de Oro</p>
+                <img src="resources/banner.png" alt="Barangay Macasandig Logo" id="bannerLogo">
+            </div>
+        </section>
+
+        <section class="welcome" id="welcome">
+            <h2>Welcome to Barangay Macasandig</h2>
+            <p>
+                Welcome to the official digital gateway of Barangay Macasandig. We are delighted to have you 
+                visit our online community! This platform is 
+                designed to be your all-in-one resource for everything happening in our vibrant barangay.
+            </p>
+            <p>
+                Whether you are a resident or a visitor, we invite you to 
+                explore our rich history and community profile, get to know our 
+                dedicated barangay officials, and discover our local schools and educational institutions. 
+                Dive into our cultural heritage by checking out our colorful 
+                festivals and events, or plan your next stop using our guide to local tourist attractions.
+            </p>
+            <p>
+                Need to get in touch? You can easily find our official contact information 
+                to interact directly with the barangay administration, as well as a dedicated 
+                list of vital emergency hotlines to keep you safe and informed.
+            </p>
+
+            <p>
+                Together, let us continue to build a peaceful, progressive, 
+                and united Macasandig. Happy exploring!
+            </p>
+            <div class="image-collage">
+                <div class="collage-item item-large">
+                    <img src="resources/events/higalaay.jpg" alt="Higalaay Festival">
+                </div>
+                <div class="collage-item">
+                    <img src="resources/collage/students.jpg" alt="Pasko sa Macasandig">
+                </div>
+                <div class="collage-item">
+                    <img src="resources/spots/star-gate-image.jpg" alt="Fiesta ng Macasandig">
+                </div>
+                <div class="collage-item">
+                    <img src="resources/Emergency_Hotlines_Images/police.jpg" alt="Macasandig Barangay Hall">
+                </div>
+                 <div class="collage-item">
+                    <img src="resources/officials/captain.jpg" alt="Macasandig Barangay Hall">
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <h2>About Barangay Macasandig</h2>
+            <p>
+               Historically, the barangay has played a vital role in the city's growth,
+               serving as a major residential and institutional hub. It hosts prominent schools and universities,
+               bustling local enterprises, and essential landmarks that draw people from all over the region. 
+               This unique blend of academic life and local commerce infuses the area with a vibrant energy, 
+               making it a dynamic place to live, study, and do business.
+            </p>
+
+            <p>In the face of modern urban challenges, the residents of Macasandig have consistently 
+                demonstrated a strong spirit of unity and bayanihan (communal unity). Local initiatives 
+                focus heavily on environmental preservation, disaster preparedness, and health programs 
+                to ensure the community remains secure and adaptable. By bridging the gap between proactive 
+                local leadership and grassroots participation, 
+                the barangay successfully fosters an inclusive environment where every resident can thrive.</p>
+            <img src="resources/macasandig-about.jpg" alt="" class="displayImages">
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-col footer-location">
+                <h3>Brgy. Macasandig Location</h3>
+                <section class="map-section">
+                    <div id="map"></div>
+                </section>
+            </div>
+
+            <div class="footer-col footer-nav">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="home.html" class="active">Home</a></li>
+                    <li><a href="home.html#about">About the Barangay</a></li>
+                    <li><a href="tourest_index.html">Tourist Attractions</a></li>
+                    <li><a href="officials_index.html">Officials</a></li>
+                    <li><a href="emergency_hotlines_index.html">Emergency Hotlines</a></li>
+                    <li><a href="schools_index.html">Schools</a></li>
+                    <li><a href="festivals_events_index.html">Festivals and Events</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col footer-services">
+                <h3>Our Services</h3>
+                <ul>
+                    <li>Barangay Clearances</li>
+                    <li>Certificate of Indigency</li>
+                    <li>Business Endorsements</li>
+                    <li>Lupon Dispute Mediation</li>
+                </ul>
+                <h3 style="margin-top: 15px;">Office Hours</h3>
+                <p><i class="fa-solid fa-clock"></i> Mon - Fri | 8:00 AM - 5:00 PM</p>
+                <p><small style="color: #bbb;">*Emergency response is active 24/7</small></p>
+            </div>
+
+            <div class="footer-col footer-contact">
+                <h3>Contact Us</h3>
+                <p><i class="fa fa-map-marker"></i> FJ8V+5RV, Tomas Saco St, Cagayan De Oro City, Misamis Oriental</p>
+                <p><i class="fa fa-phone"></i> +63 (088) 882 6229</p>
+                <p><i class="fa fa-envelope"></i>  macasandigcdeo@gmail.com</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Barangay Macasandig | All Rights Reserved</p>
+        </div>
+</footer>
+
+    <script src="Script/hamburger.js"></script>
+    <script src="Script/map.js"></script>
+</body>
+</html>
